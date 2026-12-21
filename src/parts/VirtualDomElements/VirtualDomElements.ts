@@ -16,6 +16,7 @@ export const THead = 14
 export const Tr = 15
 export const I = 16
 export const Img = 17
+// eslint-disable-next-line best-practices/no-duplicate-const-enum-values -- Root is the virtual DOM root sentinel and keeps its published value 0
 export const Root = 0
 export const Ins = 20
 export const Del = 21
