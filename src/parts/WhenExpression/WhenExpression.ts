@@ -19,6 +19,7 @@ export const FocusEditorCompletions = 9
 export const FocusEditorHover = 51
 export const FocusEditorImage = 10
 export const FocusEditorRename = 11
+// eslint-disable-next-line best-practices/no-duplicate-const-enum-values -- FocusEditorText is published with the same value as FocusEditor
 export const FocusEditorText = 12
 export const FocusExplorer = 13
 export const FocusExplorerEditBox = 14
